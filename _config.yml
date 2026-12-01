@@ -1,0 +1,30 @@
+title: "Glaciologia Computacional com ICESat-2"
+author: "William Jota Filho"
+copyright: "2026"
+logo: ""
+
+execute:
+  execute_notebooks: "off"
+  timeout: 180
+
+parse:
+  myst_enable_extensions:
+    - dollarmath
+    - amsmath
+    - colon_fence
+    - admonition
+    - deflist
+
+html:
+  use_issues_button: true
+  use_repository_button: true
+  use_edit_page_button: false
+  home_page_in_navbar: true
+
+repository:
+  url: https://github.com/williamjot/GLACIOLOGY_COURSE
+  branch: main
+
+launch_buttons:
+  notebook_interface: "jupyterlab"
+  binderhub_url: "https://mybinder.org"

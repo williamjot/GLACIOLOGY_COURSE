@@ -1,0 +1,33 @@
+format: jb-book
+root: README
+parts:
+  - caption: "Parte I — Introdução"
+    chapters:
+      - file: aulas/00_introducao
+
+  - caption: "Parte II — O gelo e seu movimento"
+    chapters:
+      - file: aulas/01_mantos_de_gelo
+      - file: aulas/02_conservacao_de_massa
+      - file: aulas/03_velocidade_do_gelo
+      - file: aulas/04_tensao_e_tensao_motriz
+      - file: aulas/05_deformacao_e_reologia
+      - file: aulas/06_gelo_raso
+      - file: aulas/07_gelo_flutuante_e_misi
+      - file: aulas/08_derretimento_basal
+
+  - caption: "Parte III — Altimetria a laser com ICESat-2"
+    chapters:
+      - file: aulas/09_como_o_icesat2_mede
+      - file: aulas/10_obter_e_ler_atl06
+      - file: aulas/11_referencias_e_correcoes
+
+  - caption: "Parte IV — Da elevação à massa"
+    chapters:
+      - file: aulas/12_mudanca_de_elevacao
+      - file: aulas/13_de_dhdt_a_massa
+      - file: aulas/14_derretimento_basal_com_icesat2
+
+  - caption: "Sobre o curso"
+    chapters:
+      - file: EMENTA

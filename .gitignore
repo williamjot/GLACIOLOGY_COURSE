@@ -1,0 +1,25 @@
+# Ambientes e cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+_build/
+
+# Dados extraídos pelos alunos (gerados pelas Aulas 10-12; não versionar)
+dados/
+
+# Arquivos brutos ICESat-2 e grades: nunca versionar
+*.h5
+*.hdf5
+*.nc
+*.tif
+
+# Versão anterior do curso, mantida só localmente
+_arquivo_v1_*/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
