@@ -28,8 +28,19 @@ Curso em notebooks Jupyter sobre dinâmica de mantos de gelo e altimetria a lase
 | IV. Da elevação à massa | [12](aulas/12_mudanca_de_elevacao.ipynb) | $dh/dt$ por trilhas repetidas, jackknife por passagem, sazonalidade |
 | | [13](aulas/13_de_dhdt_a_massa.ipynb) | Área, densidade, GIA, correlação espacial, nível do mar |
 | | [14](aulas/14_derretimento_basal_com_icesat2.ipynb) | Derretimento basal sem estado estacionário; Euleriano e Lagrangiano |
+| V. Métodos numéricos e estatística | [15](aulas/15_derivadas_e_estabilidade_numerica.ipynb) | Diferenças finitas, ruído das derivadas, suavização, estabilidade, Runge-Kutta, vazamento |
+| | [16](aulas/16_regressao_robusta.ipynb) | Outliers, MAD, rejeição iterativa, Huber e L1 por IRLS, critérios de aceitação |
+| | [17](aulas/17_dependencia_e_krigagem.ipynb) | Autocorrelação e $n_\text{ef}$, semivariograma, krigagem do leito, validação cruzada por linha |
+| | [18](aulas/18_propagacao_e_reamostragem.ipynb) | Quadratura, Monte Carlo, erro comum, média ponderada, jackknife e bootstrap por grupos e blocos |
+| | [19](aulas/19_testes_e_comparacoes.ipynb) | Teste pareado, poder, permutação, Benjamini–Hochberg, efeitos fixos, Bland–Altman |
+| | [20](aulas/20_tendencias_quebras_e_limiares.ipynb) | Theil–Sen, ajuste não linear, data de quebra, regressão logística, AIC e BIC |
+| VI. Fraturas, frente e mélange | [21](aulas/21_fraturas_e_tensao_de_von_mises.ipynb) | Deformações principais, tensão de von Mises, profundidade de Nye, mecânica da fratura |
+| | [22](aulas/22_detectar_fendas_com_icesat2.ipynb) | Fendas em perfis de fótons: caixas de 2 m, teto móvel, trechos, controle invertido, validação |
+| | [23](aulas/23_frente_melange_e_fragmentos.ipynb) | Espalhamento livre e buttressing, força na frente, calado e encalhe de fragmentos |
 
 Cada aula termina com exercícios. A [ementa](EMENTA.md) traz o cronograma sugerido e a bibliografia.
+
+As Partes V e VI formam um módulo avançado. A Parte V formaliza as escolhas estatísticas e numéricas feitas nas Partes III e IV (por que suavizar antes de derivar, por que um desvio robusto, por que o jackknife por passagem). A Parte VI aplica a teoria das Aulas 04, 05 e 07 a fraturas, à frente das plataformas e à mélange.
 
 ## Como rodar
 
@@ -39,7 +50,7 @@ conda activate glaciologia-icesat2
 jupyter lab
 ```
 
-As Aulas 00–09 precisam apenas de internet (leem recortes do BedMachine e do MEaSUREs sob demanda). As Aulas 10–14 precisam de uma conta gratuita no [Earthdata Login](https://urs.earthdata.nasa.gov): na primeira execução, `earthaccess.login()` pede usuário e senha e pode gravá-los num `.netrc`.
+As Aulas 00–09 precisam apenas de internet (leem recortes do BedMachine e do MEaSUREs sob demanda). As Aulas 15–23 não dependem do ATL06: usam dados sintéticos e, nas Aulas 15, 17, 21 e 23, recortes do BedMachine e do MEaSUREs lidos sob demanda. As Aulas 10–14 precisam de uma conta gratuita no [Earthdata Login](https://urs.earthdata.nasa.gov): na primeira execução, `earthaccess.login()` pede usuário e senha e pode gravá-los num `.netrc`.
 
 A Aula 11 baixa as ~30 passagens da trilha 0698 sobre a Thwaites, **uma de cada vez**: cada arquivo `.h5` é aberto, as variáveis necessárias são extraídas para um Parquet leve em `dados/`, e o `.h5` é apagado num bloco `try/finally`. Nenhum arquivo bruto permanece em disco. As Aulas 12–14 leem os arquivos gerados.
 

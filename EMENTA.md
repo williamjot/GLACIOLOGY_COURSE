@@ -8,6 +8,8 @@
 
 Geometria e vocabulário de mantos de gelo. Balanço de massa superficial e basal; equação de continuidade integrada na vertical nas formas Euleriana e Lagrangiana. Medição de velocidade do gelo e descarga. Tensor de tensões, tensão desviadora e tensão motriz. Taxa de deformação, lei de Glen e dependência com a temperatura. Aproximação de gelo raso, perfil de Vialov, deslizamento basal e aproximação de plataforma fina. Equilíbrio hidrostático, altura acima da flutuação, flexão por maré, buttressing e instabilidade do manto de gelo marinho. Derretimento basal: oceanografia do Mar de Amundsen, ponto de fusão sob pressão, parametrizações e estimativa por conservação de massa. Altimetria a laser contadora de fótons (ICESat-2/ATLAS), produtos ATL03/06/11/15. Acesso a dados da NASA, estrutura HDF5, valores de preenchimento e controle de qualidade. Referenciais verticais e correções de maré e atmosféricas, verificadas empiricamente. Taxa de mudança de elevação por trilhas repetidas com correção de inclinação; incerteza por jackknife; sazonalidade. Conversão de elevação em massa e nível do mar: extrapolação espacial, densidade, firn, GIA e correlação espacial dos erros. Derretimento basal com altimetria.
 
+Módulo avançado (Aulas 15–23): diferenças finitas, amplificação de ruído por derivadas, suavização e estabilidade de esquemas explícitos; integração de trajetórias; regressão robusta (MAD, M-estimadores, IRLS); autocorrelação, número efetivo de observações, semivariograma e krigagem; propagação de incertezas, Monte Carlo, erros comuns, jackknife e bootstrap por grupos e por blocos; testes pareados, poder estatístico, permutação, controle da taxa de falsas descobertas, efeitos fixos e concordância de Bland–Altman; Theil–Sen, ajuste não linear, datas de quebra, regressão logística e critérios de informação. Fraturas: deformações principais, tensão de von Mises, modelo de Nye e mecânica linear elástica da fratura; detecção de fendas em perfis de fótons; espalhamento livre, número de buttressing, força frontal, mélange e encalhe de fragmentos.
+
 ## Cronograma sugerido
 
 | Semana | Aula | Atividade |
@@ -27,6 +29,22 @@ Geometria e vocabulário de mantos de gelo. Balanço de massa superficial e basa
 | 13 | 12 Mudança de elevação | Exercícios 12.1–12.5 |
 | 14 | 13 Massa e nível do mar | Exercícios 13.1–13.4 |
 | 15 | 14 Derretimento basal com ICESat-2 | Exercícios 14.1–14.4; **entrega do projeto final** |
+
+### Módulo avançado (segundo semestre ou disciplina optativa, 9 semanas)
+
+| Semana | Aula | Atividade |
+|---:|---|---|
+| 1 | 15 Derivadas e estabilidade numérica | Exercícios 15.1–15.6 |
+| 2 | 16 Regressão robusta | Exercícios 16.1–16.6 |
+| 3 | 17 Dependência e krigagem | Exercícios 17.1–17.6 |
+| 4 | 18 Propagação e reamostragem | Exercícios 18.1–18.6 |
+| 5 | 19 Testes e comparações | Exercícios 19.1–19.6 |
+| 6 | 20 Tendências, quebras e limiares | Exercícios 20.1–20.6; **prova (Aulas 15–20)** |
+| 7 | 21 Fraturas e tensão de von Mises | Exercícios 21.1–21.5 |
+| 8 | 22 Detectar fendas com ICESat-2 | Exercícios 22.1–22.6 |
+| 9 | 23 Frente, mélange e fragmentos | Exercícios 23.1–23.5; **entrega do projeto** |
+
+O projeto do módulo avançado pode refazer uma análise das Partes III e IV substituindo cada escolha estatística pela alternativa vista nas Aulas 16–20 (por exemplo, L1 no lugar do corte de 3σ, bootstrap por passagem no lugar do erro formal) e mostrar quanto o resultado muda.
 
 **Projeto final sugerido:** repetir as Aulas 10–14 para outra geleira do Mar de Amundsen (Pine Island, Smith, Pope ou Kohler) ou para várias trilhas da Thwaites, com um relatório que declare cada escolha metodológica, o teste usado para justificá-la e o orçamento de incerteza.
 
@@ -61,6 +79,24 @@ Geometria e vocabulário de mantos de gelo. Balanço de massa superficial e basa
 - Holland, D. M. & Jenkins, A. (1999). Modeling thermodynamic ice–ocean interactions at the base of an ice shelf. *J. Phys. Oceanogr.* 29, 1787–1800.
 - Jenkins, A. et al. (2018). West Antarctic Ice Sheet retreat in the Amundsen Sea driven by decadal oceanic variability. *Nat. Geosci.* 11, 733–738.
 - Rignot, E. et al. (2013). Ice-shelf melting around Antarctica. *Science* 341, 266–270.
+
+**Estatística e métodos numéricos**
+- Huber, P. J. & Ronchetti, E. M. (2009). *Robust Statistics*, 2ª ed. Wiley.
+- Efron, B. & Tibshirani, R. J. (1993). *An Introduction to the Bootstrap*. Chapman & Hall.
+- Wilks, D. S. (2011). *Statistical Methods in the Atmospheric Sciences*, 3ª ed. Academic Press.
+- Cressie, N. (1993). *Statistics for Spatial Data*. Wiley.
+- Benjamini, Y. & Hochberg, Y. (1995). Controlling the false discovery rate. *J. R. Stat. Soc. B* 57, 289–300.
+- Bland, J. M. & Altman, D. G. (1986). Statistical methods for assessing agreement between two methods of clinical measurement. *Lancet* 327, 307–310.
+- Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. *J. Am. Stat. Assoc.* 63, 1379–1389.
+
+**Fraturas, frente e mélange**
+- Nye, J. F. (1957). The distribution of stress and velocity in glaciers and ice-sheets. *Proc. R. Soc. A* 239, 113–133.
+- Weertman, J. (1957). Deformation of floating ice shelves. *J. Glaciol.* 3, 38–42.
+- van der Veen, C. J. (1998). Fracture mechanics approach to penetration of surface crevasses on glaciers. *Cold Reg. Sci. Technol.* 27, 31–47.
+- Morlighem, M. et al. (2016). Modeling of Store Gletscher's calving dynamics, West Greenland, in response to ocean thermal forcing. *Geophys. Res. Lett.* 43, 2659–2666.
+- Gudmundsson, G. H. (2013). Ice-shelf buttressing and the stability of marine ice sheets. *The Cryosphere* 7, 647–655.
+- Fürst, J. J. et al. (2016). The safety band of Antarctic ice shelves. *Nat. Clim. Change* 6, 479–482.
+- Robel, A. A. (2017). Thinning sea ice weakens buttressing force of iceberg mélange and promotes calving. *Nat. Commun.* 8, 14596.
 
 **ICESat-2 e mudança de massa**
 - Markus, T. et al. (2017). The Ice, Cloud, and land Elevation Satellite-2 (ICESat-2). *Remote Sens. Environ.* 190, 260–273.
