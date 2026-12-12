@@ -32,6 +32,10 @@ parts:
     chapters:
       - file: aulas/15_criterios_e_hipoteses
 
+  - caption: "Aprofundamento"
+    chapters:
+      - file: aulas/16_modelagem_matematica
+
   - caption: "Sobre o curso"
     chapters:
       - file: EMENTA

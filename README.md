@@ -29,6 +29,7 @@ Curso em notebooks Jupyter sobre dinâmica de mantos de gelo e altimetria a lase
 | | [13](aulas/13_de_dhdt_a_massa.ipynb) | Área, densidade, GIA, orçamento de incerteza por Monte Carlo, krigagem, vazamento do GRACE |
 | | [14](aulas/14_derretimento_basal_com_icesat2.ipynb) | Derretimento basal Euleriano e Lagrangiano (ajuste de Meng), jackknife, poder, MDC, Benjamini–Hochberg |
 | Fechamento | [15](aulas/15_criterios_e_hipoteses.ipynb) | Critérios e hipóteses do curso e dos projetos, cada um com um teste executável e o valor adotado |
+| Aprofundamento | [16](aulas/16_modelagem_matematica.ipynb) | Modelagem matemática: deduzir as equações a partir das leis de conservação, adimensionalizar, resolver e verificar contra soluções exatas (SSA, fluxo de Schoof, flexão, propagação de erro). Pode ser estudada logo depois da Parte II |
 
 Cada aula termina com exercícios. A [ementa](EMENTA.md) traz o cronograma sugerido e a bibliografia.
 

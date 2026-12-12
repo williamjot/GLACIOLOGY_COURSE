@@ -31,6 +31,8 @@ Métodos que acompanham a teoria: diferenças finitas e amplificação de ruído
 | 15 | 14 Derretimento basal com ICESat-2 | Exercícios 14.1–14.9 |
 | 16 | 15 Critérios e hipóteses | Exercícios 15.1–15.5; **entrega do projeto final** |
 
+A Aula 16 (modelagem matemática) é um aprofundamento opcional, sem semana própria. Ela pode ser estudada em paralelo às semanas da Parte II, com os Exercícios 16.1–16.7.
+
 **Projeto final sugerido:** repetir as Aulas 10–14 para outra geleira do Mar de Amundsen (Pine Island, Smith, Pope ou Kohler) ou para várias trilhas da Thwaites, com um relatório que declare cada escolha metodológica, o teste usado para justificá-la (no formato da Aula 15) e o orçamento de incerteza.
 
 ## Avaliação sugerida
