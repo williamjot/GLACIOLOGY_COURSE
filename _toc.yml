@@ -28,20 +28,9 @@ parts:
       - file: aulas/13_de_dhdt_a_massa
       - file: aulas/14_derretimento_basal_com_icesat2
 
-  - caption: "Parte V — Métodos numéricos e estatística"
+  - caption: "Fechamento"
     chapters:
-      - file: aulas/15_derivadas_e_estabilidade_numerica
-      - file: aulas/16_regressao_robusta
-      - file: aulas/17_dependencia_e_krigagem
-      - file: aulas/18_propagacao_e_reamostragem
-      - file: aulas/19_testes_e_comparacoes
-      - file: aulas/20_tendencias_quebras_e_limiares
-
-  - caption: "Parte VI — Fraturas, frente e mélange"
-    chapters:
-      - file: aulas/21_fraturas_e_tensao_de_von_mises
-      - file: aulas/22_detectar_fendas_com_icesat2
-      - file: aulas/23_frente_melange_e_fragmentos
+      - file: aulas/15_criterios_e_hipoteses
 
   - caption: "Sobre o curso"
     chapters:

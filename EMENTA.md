@@ -1,52 +1,37 @@
 # Ementa
 
 - **Nível:** graduação avançada (Geologia, Geofísica, Física, Engenharia Ambiental, Oceanografia) e pós-graduação.
-- **Carga horária sugerida:** 60 h (15 semanas, 4 h por semana: 2 h de teoria e 2 h de prática com os notebooks).
+- **Carga horária sugerida:** 64 h (16 semanas, 4 h por semana: 2 h de teoria e 2 h de prática com os notebooks).
 - **Pré-requisitos:** cálculo em várias variáveis, noções de equações diferenciais, estatística básica e Python introdutório (`numpy`, `matplotlib`).
 
 ## Conteúdo
 
 Geometria e vocabulário de mantos de gelo. Balanço de massa superficial e basal; equação de continuidade integrada na vertical nas formas Euleriana e Lagrangiana. Medição de velocidade do gelo e descarga. Tensor de tensões, tensão desviadora e tensão motriz. Taxa de deformação, lei de Glen e dependência com a temperatura. Aproximação de gelo raso, perfil de Vialov, deslizamento basal e aproximação de plataforma fina. Equilíbrio hidrostático, altura acima da flutuação, flexão por maré, buttressing e instabilidade do manto de gelo marinho. Derretimento basal: oceanografia do Mar de Amundsen, ponto de fusão sob pressão, parametrizações e estimativa por conservação de massa. Altimetria a laser contadora de fótons (ICESat-2/ATLAS), produtos ATL03/06/11/15. Acesso a dados da NASA, estrutura HDF5, valores de preenchimento e controle de qualidade. Referenciais verticais e correções de maré e atmosféricas, verificadas empiricamente. Taxa de mudança de elevação por trilhas repetidas com correção de inclinação; incerteza por jackknife; sazonalidade. Conversão de elevação em massa e nível do mar: extrapolação espacial, densidade, firn, GIA e correlação espacial dos erros. Derretimento basal com altimetria.
 
-Módulo avançado (Aulas 15–23): diferenças finitas, amplificação de ruído por derivadas, suavização e estabilidade de esquemas explícitos; integração de trajetórias; regressão robusta (MAD, M-estimadores, IRLS); autocorrelação, número efetivo de observações, semivariograma e krigagem; propagação de incertezas, Monte Carlo, erros comuns, jackknife e bootstrap por grupos e por blocos; testes pareados, poder estatístico, permutação, controle da taxa de falsas descobertas, efeitos fixos e concordância de Bland–Altman; Theil–Sen, ajuste não linear, datas de quebra, regressão logística e critérios de informação. Fraturas: deformações principais, tensão de von Mises, modelo de Nye e mecânica linear elástica da fratura; detecção de fendas em perfis de fótons; espalhamento livre, número de buttressing, força frontal, mélange e encalhe de fragmentos.
+Métodos que acompanham a teoria: diferenças finitas e amplificação de ruído por derivadas, suavização e função de transferência, estabilidade de esquemas explícitos, integração de trajetórias por Runge-Kutta; deformações principais, tensão de von Mises, modelo de Nye, mecânica da fratura e detecção de fendas em perfis de fótons; regressão robusta (MAD, IRLS), autocorrelação e número efetivo de observações, semivariograma e krigagem com validação cruzada por linha; propagação de incertezas por quadratura e Monte Carlo, erros comuns, jackknife por grupos; ajuste Lagrangiano de superfície e tendência, teste pareado, poder estatístico, mudança mínima detectável e controle da taxa de falsas descobertas; vazamento em gravimetria. Fechamento: critérios e hipóteses do curso e dos projetos, cada um com teste executável e análise de sensibilidade.
 
 ## Cronograma sugerido
 
 | Semana | Aula | Atividade |
 |---:|---|---|
-| 1 | 00 Introdução | configuração do ambiente; Exercícios 0.1–0.3 |
-| 2 | 01 Mantos de gelo | Exercícios 1.1–1.4 |
-| 3 | 02 Conservação de massa | Exercícios 2.1–2.4 |
-| 4 | 03 Velocidade do gelo | Exercícios 3.1–3.4 |
-| 5 | 04 Tensão motriz | Exercícios 4.1–4.5 |
-| 6 | 05 Reologia | Exercícios 5.1–5.4 |
-| 7 | 06 Gelo raso | Exercícios 6.1–6.4; **prova 1 (Aulas 01–06)** |
-| 8 | 07 Gelo flutuante e MISI | Exercícios 7.1–7.4 |
-| 9 | 08 Derretimento basal | Exercícios 8.1–8.5 |
-| 10 | 09 Como o ICESat-2 mede | Exercícios 9.1–9.4 |
-| 11 | 10 Obter e ler ATL06 | Exercícios 10.1–10.4 |
-| 12 | 11 Correções | Exercícios 11.1–11.4 |
-| 13 | 12 Mudança de elevação | Exercícios 12.1–12.5 |
-| 14 | 13 Massa e nível do mar | Exercícios 13.1–13.4 |
-| 15 | 14 Derretimento basal com ICESat-2 | Exercícios 14.1–14.4; **entrega do projeto final** |
+| 1 | 00 Introdução | configuração do ambiente; Exercícios 0.1–0.4 |
+| 2 | 01 Mantos de gelo | Exercícios 1.1–1.7 |
+| 3 | 02 Conservação de massa | Exercícios 2.1–2.7 |
+| 4 | 03 Velocidade do gelo | Exercícios 3.1–3.6 |
+| 5 | 04 Tensão motriz | Exercícios 4.1–4.8 |
+| 6 | 05 Reologia | Exercícios 5.1–5.7 |
+| 7 | 06 Gelo raso | Exercícios 6.1–6.6; **prova 1 (Aulas 01–06)** |
+| 8 | 07 Gelo flutuante e MISI | Exercícios 7.1–7.9 |
+| 9 | 08 Derretimento basal | Exercícios 8.1–8.8 |
+| 10 | 09 Como o ICESat-2 mede | Exercícios 9.1–9.9 |
+| 11 | 10 Obter e ler ATL06 | Exercícios 10.1–10.5 |
+| 12 | 11 Correções | Exercícios 11.1–11.8 |
+| 13 | 12 Mudança de elevação | Exercícios 12.1–12.10 |
+| 14 | 13 Massa e nível do mar | Exercícios 13.1–13.9 |
+| 15 | 14 Derretimento basal com ICESat-2 | Exercícios 14.1–14.9 |
+| 16 | 15 Critérios e hipóteses | Exercícios 15.1–15.5; **entrega do projeto final** |
 
-### Módulo avançado (segundo semestre ou disciplina optativa, 9 semanas)
-
-| Semana | Aula | Atividade |
-|---:|---|---|
-| 1 | 15 Derivadas e estabilidade numérica | Exercícios 15.1–15.6 |
-| 2 | 16 Regressão robusta | Exercícios 16.1–16.6 |
-| 3 | 17 Dependência e krigagem | Exercícios 17.1–17.6 |
-| 4 | 18 Propagação e reamostragem | Exercícios 18.1–18.6 |
-| 5 | 19 Testes e comparações | Exercícios 19.1–19.6 |
-| 6 | 20 Tendências, quebras e limiares | Exercícios 20.1–20.6; **prova (Aulas 15–20)** |
-| 7 | 21 Fraturas e tensão de von Mises | Exercícios 21.1–21.5 |
-| 8 | 22 Detectar fendas com ICESat-2 | Exercícios 22.1–22.6 |
-| 9 | 23 Frente, mélange e fragmentos | Exercícios 23.1–23.5; **entrega do projeto** |
-
-O projeto do módulo avançado pode refazer uma análise das Partes III e IV substituindo cada escolha estatística pela alternativa vista nas Aulas 16–20 (por exemplo, L1 no lugar do corte de 3σ, bootstrap por passagem no lugar do erro formal) e mostrar quanto o resultado muda.
-
-**Projeto final sugerido:** repetir as Aulas 10–14 para outra geleira do Mar de Amundsen (Pine Island, Smith, Pope ou Kohler) ou para várias trilhas da Thwaites, com um relatório que declare cada escolha metodológica, o teste usado para justificá-la e o orçamento de incerteza.
+**Projeto final sugerido:** repetir as Aulas 10–14 para outra geleira do Mar de Amundsen (Pine Island, Smith, Pope ou Kohler) ou para várias trilhas da Thwaites, com um relatório que declare cada escolha metodológica, o teste usado para justificá-la (no formato da Aula 15) e o orçamento de incerteza.
 
 ## Avaliação sugerida
 
